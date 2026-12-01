@@ -1,0 +1,3 @@
+- [Islamic reels style & rules](islamic-reels-style.md) — ta_ammull-style reels; Prophet ﷺ only as light; split long audios; one reel first for validation
+- [Social media & WhatsApp plan](social-media-next-step.md) — Metricool to post, WhatsApp Business via WhatsApp Web + Claude in Chrome
+- [Machine constraints](machine-constraints.md) — weak laptop, 8 GB RAM, nearly full C:; use whisper.cpp + system Chrome
